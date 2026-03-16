@@ -45,7 +45,7 @@ class AboutPage extends React.Component <IProps> {
 
 			   <b>Last updated</b>
 			   <ul>
-				  <li>06-01-2026</li>
+				  <li>16-03-2026</li>
 			   </ul>
 
  <b>Node Version:</b>
